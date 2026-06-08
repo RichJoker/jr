@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Baumfaellung Platzhalter</title>
+  <desc id="desc">Abstrakter Platzhalter fuer Baumfaellung mit Abtransport.</desc>
+  <rect width="900" height="675" fill="#07100b"/>
+  <circle cx="666" cy="186" r="112" fill="none" stroke="#39ff6f" stroke-width="7" opacity=".8"/>
+  <path d="M410 558 L496 190" stroke="#dfffe6" stroke-width="15" stroke-linecap="round"/>
+  <path d="M496 190 C438 210 382 188 348 146 M482 252 C555 252 606 220 646 174 M462 334 C392 352 330 338 280 292" fill="none" stroke="#39ff6f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M0 555 C190 508 312 588 480 536 C622 492 746 520 900 468 L900 675 L0 675 Z" fill="#111713"/>
+  <text x="52" y="102" fill="#39ff6f" font-family="Arial, sans-serif" font-size="40" font-weight="800">BAUMFAELLUNG</text>
+</svg>

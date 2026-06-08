@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 675" role="img" aria-labelledby="title desc">
+  <title id="title">Erdarbeiten Platzhalter</title>
+  <desc id="desc">Abstrakter Platzhalter fuer Erd- und Baggerarbeiten.</desc>
+  <rect width="900" height="675" fill="#050706"/>
+  <path d="M0 496 L176 418 L310 470 L470 350 L622 422 L900 280 L900 675 L0 675 Z" fill="#151d17"/>
+  <path d="M62 530 L210 456 L330 506 L488 388 L628 458 L826 356" fill="none" stroke="#39ff6f" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M550 250 h148 l62 82 h-270 z" fill="none" stroke="#dfffe6" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="552" cy="357" r="42" fill="none" stroke="#39ff6f" stroke-width="9"/>
+  <circle cx="708" cy="357" r="42" fill="none" stroke="#39ff6f" stroke-width="9"/>
+  <text x="52" y="102" fill="#39ff6f" font-family="Arial, sans-serif" font-size="40" font-weight="800">ERDARBEITEN</text>
+</svg>
