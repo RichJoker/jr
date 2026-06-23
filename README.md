@@ -1,51 +1,34 @@
 # JR Gartengestaltung Website
 
-Cleanes, responsives One-Page-Webdesign fuer **JR Gartengestaltung und Rundum-Service** in Ottweiler.
+Responsive Unternehmenswebsite für JR Gartengestaltung und Rundum-Service in Ottweiler.
 
-## Struktur
+## Seiten
 
-```text
-.
-├── index.html
-├── assets
-│   ├── css
-│   │   └── styles.css
-│   ├── js
-│   │   └── main.js
-│   └── images
-│       ├── gallery-baum.svg
-│       ├── gallery-erdarbeiten.svg
-│       ├── gallery-garten.svg
-│       └── gallery-pflege.svg
-└── README.md
-```
+- `index.html` - Startseite, Leistungen, Ablauf und Kontakt
+- `galerie.html` - separate Foto- und Videogalerie
+- `impressum.html` - Impressum mit gekennzeichneten Pflicht-Platzhaltern
+- `datenschutz.html` - Datenschutzerklärung mit Hosting-Platzhaltern
 
-## Inhalte
+## Medien
 
-- Premium-Look in Schwarz und Neon-Gruen
-- Responsive Navigation mit Mobile-Menue
-- Hero-Bereich mit Schnellkontakt
-- Servicebereich fuer alle genannten Leistungen
-- Interaktive Galerie-Tabs mit Platzhalterbildern
-- Kontaktfeld mit `tel:`- und `mailto:`-Buttons
-- Platzhalter fuer Impressum und Datenschutzerklaerung
+- Projektfotos: `assets/fotos`
+- Projektvideos: `assets/videos`
+- Logo und Galerie-Platzhalter: `assets/images`
+
+Hinweise zu Dateiformaten und Benennung stehen in den jeweiligen Medienordnern.
 
 ## Lokal starten
 
-Die Seite ist statisch und kann direkt im Browser geoeffnet werden:
-
-```text
-index.html
+```powershell
+py -m http.server 8080 --bind 127.0.0.1
 ```
 
-Alternativ kann ein lokaler Server genutzt werden:
+Danach ist die Website unter `http://127.0.0.1:8080` erreichbar.
 
-```bash
-python -m http.server 8000
-```
+## Vor dem Livegang
 
-Danach ist die Website unter `http://localhost:8000` erreichbar.
-
-## Anpassung
-
-Die Platzhalterbilder liegen unter `assets/images`. Sobald echte Projektbilder vorhanden sind, koennen die Bilddateien ersetzt und die `src`-Pfade in `index.html` angepasst werden.
+1. Alle gelb markierten Platzhalter in `impressum.html` und `datenschutz.html` ersetzen.
+2. Hosting-Anbieter, Serverstandort und Logfile-Speicherdauer bestätigen.
+3. HTTPS aktivieren.
+4. Nur Medien veröffentlichen, für die Nutzungs- und Persönlichkeitsrechte vorliegen.
+5. Datenschutzerklärung erneut prüfen, sobald Cookies, Karten, externe Videos, Analyse- oder Marketingdienste ergänzt werden.

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Fotos und Videos von Projekten der JR Gartengestaltung in Ottweiler." />
+    <meta name="theme-color" content="#070a08" />
+    <title>Galerie | JR Gartengestaltung</title>
+    <link rel="icon" type="image/png" href="assets/images/jr-logo-icon.png" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body data-page="galerie">
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="JR Gartengestaltung Startseite">
+        <span class="brand-mark"><img src="assets/images/jr-logo-icon.png" alt="" /></span>
+        <span class="brand-text"><strong>JR Gartengestaltung</strong><span>Rundum-Service</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Hauptnavigation" data-nav>
+        <a href="index.html">Start</a>
+        <a href="index.html#leistungen">Leistungen</a>
+        <a class="is-active" href="galerie.html">Galerie</a>
+        <a class="nav-contact" href="index.html#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="reveal">
+          <p class="eyebrow">Fotos & Videos</p>
+          <h1>Projektgalerie</h1>
+          <p>Einblicke in Gartenbau, Pflege, Erdarbeiten und weitere Arbeiten rund um Haus und Grundstück.</p>
+        </div>
+      </section>
+
+      <section class="media-section" aria-labelledby="media-title">
+        <h2 id="media-title" class="visually-hidden">Medienübersicht</h2>
+        <div class="media-tabs" role="tablist" aria-label="Medien filtern">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-filter="all">Alle</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="foto">Fotos</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="video">Videos</button>
+        </div>
+
+        <div class="media-grid">
+          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-garten.svg">
+            <img src="assets/images/gallery-garten.svg" alt="Platzhalter für ein Gartenbau-Projekt" />
+            <figcaption><span>Foto</span><strong>Gartenbau</strong></figcaption>
+          </figure>
+          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-pflege.svg">
+            <img src="assets/images/gallery-pflege.svg" alt="Platzhalter für ein Pflegeprojekt" />
+            <figcaption><span>Foto</span><strong>Gartenpflege</strong></figcaption>
+          </figure>
+          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-erdarbeiten.svg">
+            <img src="assets/images/gallery-erdarbeiten.svg" alt="Platzhalter für ein Erdarbeiten-Projekt" />
+            <figcaption><span>Foto</span><strong>Erdarbeiten</strong></figcaption>
+          </figure>
+          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-baum.svg">
+            <img src="assets/images/gallery-baum.svg" alt="Platzhalter für eine Baumfällung" />
+            <figcaption><span>Foto</span><strong>Baumarbeiten</strong></figcaption>
+          </figure>
+          <figure class="media-item reveal" data-media="video">
+            <div class="media-placeholder" aria-label="Platzhalter für ein Projektvideo">
+              <span class="play-symbol" aria-hidden="true">▶</span>
+            </div>
+            <figcaption><span>Video</span><strong>Projektvideo folgt</strong></figcaption>
+          </figure>
+          <figure class="media-item reveal" data-media="video">
+            <div class="media-placeholder" aria-label="Platzhalter für ein weiteres Projektvideo">
+              <span class="play-symbol" aria-hidden="true">▶</span>
+            </div>
+            <figcaption><span>Video</span><strong>Projektvideo folgt</strong></figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" data-lightbox aria-label="Große Bildansicht">
+      <button type="button" aria-label="Bildansicht schließen">✕</button>
+      <img src="" alt="" />
+    </dialog>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">JR Gartengestaltung</a>
+      <p>Garten- und Rundum-Service aus Ottweiler.</p>
+      <nav aria-label="Rechtliche Navigation">
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </footer>
+
+    <nav class="mobile-actions" aria-label="Schnellkontakt">
+      <a href="tel:+491629292182">Anrufen</a>
+      <a href="mailto:JR-Gartengestaltung@web.de">E-Mail</a>
+    </nav>
+  </body>
+</html>

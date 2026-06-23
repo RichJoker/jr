@@ -5,21 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="JR Gartengestaltung und Rundum-Service in 66564 Ottweiler: Garten- und Landschaftsbau, Pflege, Erdarbeiten, Baumfällung und mehr."
+      content="JR Gartengestaltung in Ottweiler: Garten- und Landschaftsbau, Garten- und Grabpflege, Erdarbeiten, Baumfällung und Rundum-Service."
     />
+    <meta name="theme-color" content="#070a08" />
     <title>JR Gartengestaltung | Rundum-Service Ottweiler</title>
     <link rel="icon" type="image/png" href="assets/images/jr-logo-icon.png" />
     <link rel="apple-touch-icon" href="assets/images/jr-logo-icon.png" />
-    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <script src="assets/js/main.js" defer></script>
   </head>
-  <body>
+  <body data-page="start">
+    <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+
     <header class="site-header" data-header>
       <a class="brand" href="#start" aria-label="JR Gartengestaltung Startseite">
-        <span class="brand-mark">
-          <img src="assets/images/jr-logo-icon.png" alt="" aria-hidden="true" />
-        </span>
+        <span class="brand-mark"><img src="assets/images/jr-logo-icon.png" alt="" /></span>
         <span class="brand-text">
           <strong>JR Gartengestaltung</strong>
           <span>Rundum-Service</span>
@@ -27,201 +27,155 @@
       </a>
 
       <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" data-nav-toggle>
-        <span></span>
-        <span></span>
+        <span></span><span></span>
       </button>
 
       <nav class="site-nav" aria-label="Hauptnavigation" data-nav>
-        <a href="#services">Service</a>
-        <a href="#galerie">Galerie</a>
-        <a href="#kontakt">Kontakt</a>
-        <a href="#impressum">Impressum</a>
+        <a href="#start" data-nav-link>Start</a>
+        <a href="#leistungen" data-nav-link>Leistungen</a>
+        <a href="#ablauf" data-nav-link>Ablauf</a>
+        <a href="galerie.html">Galerie</a>
+        <a class="nav-contact" href="#kontakt" data-nav-link>Kontakt</a>
       </nav>
     </header>
 
     <main>
-      <section class="hero" id="start" aria-labelledby="hero-title">
+      <section class="hero" id="start" aria-labelledby="hero-title" data-section>
         <div class="hero-bg" aria-hidden="true"></div>
-        <div class="hero-content">
-          <p class="eyebrow">66564 Ottweiler</p>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Gartenservice aus 66564 Ottweiler</p>
           <h1 id="hero-title">
             <span>JR</span>
             <span class="title-accent">Gartengestaltung</span>
           </h1>
           <p class="hero-copy">
-            Garten- und Landschaftsbau mit sauberer Ausführung, direkter Abstimmung und einem Rundum-Service für private
-            und gewerbliche Außenbereiche.
+            Zuverlässige Pflege, saubere Erdarbeiten und durchdachte Gartengestaltung für private und gewerbliche
+            Außenbereiche.
           </p>
           <div class="hero-actions" aria-label="Schnellkontakt">
-            <a class="btn btn-primary" href="tel:+491629292182">Anrufen</a>
-            <a class="btn btn-secondary" href="mailto:JR-Gartengestaltung@web.de">E-Mail senden</a>
+            <a class="btn btn-primary" href="tel:+491629292182">Jetzt anrufen <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="#leistungen">Leistungen ansehen <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <div class="hero-panel" aria-label="Kurzprofil">
-          <span class="panel-kicker">Premium Service</span>
-          <strong>Garten, Erdarbeiten, Baumfällung, Verkehrssicherung.</strong>
-          <p>Ein Ansprechpartner für Planung, Umsetzung und Pflege.</p>
-        </div>
-      </section>
 
-      <section class="section intro" aria-label="Leistungsversprechen">
-        <div class="intro-grid">
-          <div>
-            <p class="eyebrow">Sauber. Direkt. Zuverlässig.</p>
-            <h2>Alles rund um Grünflächen, Erdarbeiten und Pflege.</h2>
+        <aside class="hero-panel reveal" aria-label="Kurzprofil">
+          <p class="panel-kicker">Direkt & persönlich</p>
+          <strong>Ein Ansprechpartner für Planung, Umsetzung und Pflege.</strong>
+          <div class="panel-facts">
+            <span><b>9</b> Leistungsbereiche</span>
+            <span><b>Regional</b> rund um Ottweiler</span>
           </div>
-          <p>
-            JR Gartengestaltung kombiniert handwerkliche Leistung mit klarer Kommunikation. Ob regelmäßige Gartenpflege,
-            anspruchsvolle Rodung oder schnelle Hilfe vor Ort: Der Ablauf bleibt transparent und pragmatisch.
-          </p>
-        </div>
+          <a href="mailto:JR-Gartengestaltung@web.de">JR-Gartengestaltung@web.de</a>
+        </aside>
       </section>
 
-      <section class="section services" id="services" aria-labelledby="services-title">
-        <div class="section-heading">
+      <section class="promise-band" aria-label="Leistungsversprechen">
+        <span>Saubere Ausführung</span>
+        <span>Direkte Abstimmung</span>
+        <span>Flexible Termine</span>
+        <span>Ordentliche Übergabe</span>
+      </section>
+
+      <section class="section services" id="leistungen" aria-labelledby="services-title" data-section>
+        <div class="section-heading reveal">
           <p class="eyebrow">Leistungen</p>
-          <h2 id="services-title">Rundum-Service für Ihr Projekt</h2>
+          <h2 id="services-title">Alles, was draußen anfällt.</h2>
+          <p>Klicken oder tippen Sie auf eine Leistung, um mehr zu erfahren.</p>
         </div>
 
         <div class="service-grid">
-          <article class="service-card">
-            <span>01</span>
-            <h3>Garten- und Landschaftsbau</h3>
+          <details class="service-card reveal">
+            <summary><span>01</span><h3>Garten- und Landschaftsbau</h3><i aria-hidden="true">+</i></summary>
             <p>Neuanlage, Umgestaltung und strukturierte Außenbereiche mit sauberer Ausführung.</p>
-          </article>
-          <article class="service-card">
-            <span>02</span>
-            <h3>Gartenpflege</h3>
-            <p>Pflegearbeiten für Rasen, Beete, Hecken und saisonale Einsätze.</p>
-          </article>
-          <article class="service-card">
-            <span>03</span>
-            <h3>Erd- und Baggerarbeiten</h3>
-            <p>Aushub, Vorbereitung, Modellierung und Maschinenarbeiten rund ums Grundstück.</p>
-          </article>
-          <article class="service-card">
-            <span>04</span>
-            <h3>Dachrinnenreinigung</h3>
-            <p>Reinigung und Freihalten von Dachrinnen für funktionierende Entwässerung.</p>
-          </article>
-          <article class="service-card">
-            <span>05</span>
-            <h3>Baumfällung mit Abtransport</h3>
-            <p>Sichere Fällarbeiten inklusive Entfernung des Schnittguts.</p>
-          </article>
-          <article class="service-card">
-            <span>06</span>
-            <h3>Rodungen</h3>
-            <p>Freimachen von Flächen, Entfernen von Bewuchs und Vorbereitung für neue Nutzung.</p>
-          </article>
-          <article class="service-card">
-            <span>07</span>
-            <h3>Trockenlegung</h3>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>02</span><h3>Gartenpflege</h3><i aria-hidden="true">+</i></summary>
+            <p>Rasen, Beete, Hecken und saisonale Pflegearbeiten für dauerhaft gepflegte Flächen.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>03</span><h3>Grabpflege</h3><i aria-hidden="true">+</i></summary>
+            <p>Respektvolle, regelmäßige Pflege und saisonale Gestaltung von Grabstätten nach Absprache.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>04</span><h3>Erd- und Baggerarbeiten</h3><i aria-hidden="true">+</i></summary>
+            <p>Aushub, Vorbereitung, Modellierung und Maschinenarbeiten rund um Ihr Grundstück.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>05</span><h3>Dachrinnenreinigung</h3><i aria-hidden="true">+</i></summary>
+            <p>Reinigung und Freihalten von Dachrinnen für eine funktionierende Entwässerung.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>06</span><h3>Baumfällung & Abtransport</h3><i aria-hidden="true">+</i></summary>
+            <p>Sichere Fällarbeiten inklusive Entfernung und fachgerechtem Abtransport des Schnittguts.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>07</span><h3>Rodungen</h3><i aria-hidden="true">+</i></summary>
+            <p>Freimachen von Flächen und Vorbereitung für eine neue, saubere Nutzung.</p>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>08</span><h3>Trockenlegung</h3><i aria-hidden="true">+</i></summary>
             <p>Unterstützung bei Maßnahmen gegen Feuchtigkeit an Haus und Grundstück.</p>
-          </article>
-          <article class="service-card">
-            <span>08</span>
-            <h3>RSA Verkehrssicherung</h3>
-            <p>Absicherung von Arbeitsbereichen und Baustellen nach Bedarf.</p>
-          </article>
+          </details>
+          <details class="service-card reveal">
+            <summary><span>09</span><h3>RSA Verkehrssicherung</h3><i aria-hidden="true">+</i></summary>
+            <p>Bedarfsgerechte Absicherung von Arbeitsbereichen und Baustellen.</p>
+          </details>
         </div>
       </section>
 
-      <section class="section gallery" id="galerie" aria-labelledby="gallery-title">
-        <div class="section-heading">
-          <p class="eyebrow">Galerie</p>
-          <h2 id="gallery-title">Projektbilder folgen</h2>
+      <section class="section process" id="ablauf" aria-labelledby="process-title" data-section>
+        <div class="section-heading reveal">
+          <p class="eyebrow">Einfacher Ablauf</p>
+          <h2 id="process-title">Von der Anfrage bis zur Übergabe.</h2>
         </div>
+        <ol class="process-list">
+          <li class="reveal"><span>01</span><div><h3>Anfragen</h3><p>Projekt kurz telefonisch oder per E-Mail schildern.</p></div></li>
+          <li class="reveal"><span>02</span><div><h3>Abstimmen</h3><p>Umfang, Termin und Vorgehen werden transparent geklärt.</p></div></li>
+          <li class="reveal"><span>03</span><div><h3>Umsetzen</h3><p>Saubere Durchführung und ordentliche Übergabe vor Ort.</p></div></li>
+        </ol>
+      </section>
 
-        <div class="gallery-tabs" role="tablist" aria-label="Galerie Kategorien">
-          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-filter="all">Alle</button>
-          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="garten">Gartenbau</button>
-          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="pflege">Pflege</button>
-          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="erdarbeiten">Erdarbeiten</button>
+      <section class="gallery-teaser" aria-labelledby="gallery-teaser-title">
+        <div class="gallery-teaser-copy reveal">
+          <p class="eyebrow">Projekte</p>
+          <h2 id="gallery-teaser-title">Arbeiten, die man sehen kann.</h2>
+          <p>In der Galerie finden Sie künftig Fotos und Videos abgeschlossener Projekte.</p>
+          <a class="btn btn-primary" href="galerie.html">Galerie öffnen <span aria-hidden="true">↗</span></a>
         </div>
-
-        <div class="gallery-grid">
-          <article class="gallery-item" data-category="garten">
-            <img src="assets/images/gallery-garten.svg" alt="Platzhalter für Gartenbau-Projekt" />
-            <div>
-              <span>Gartenbau</span>
-              <strong>Projektfoto folgt</strong>
-            </div>
-          </article>
-          <article class="gallery-item" data-category="pflege">
-            <img src="assets/images/gallery-pflege.svg" alt="Platzhalter für Gartenpflege-Projekt" />
-            <div>
-              <span>Pflege</span>
-              <strong>Projektfoto folgt</strong>
-            </div>
-          </article>
-          <article class="gallery-item" data-category="erdarbeiten">
-            <img src="assets/images/gallery-erdarbeiten.svg" alt="Platzhalter für Erdarbeiten-Projekt" />
-            <div>
-              <span>Erdarbeiten</span>
-              <strong>Projektfoto folgt</strong>
-            </div>
-          </article>
-          <article class="gallery-item" data-category="garten">
-            <img src="assets/images/gallery-baum.svg" alt="Platzhalter für Baumfällung-Projekt" />
-            <div>
-              <span>Baumfällung</span>
-              <strong>Projektfoto folgt</strong>
-            </div>
-          </article>
+        <div class="teaser-images reveal" aria-hidden="true">
+          <img src="assets/images/gallery-garten.svg" alt="" />
+          <img src="assets/images/gallery-erdarbeiten.svg" alt="" />
+          <img src="assets/images/gallery-pflege.svg" alt="" />
         </div>
       </section>
 
-      <section class="contact-section" id="kontakt" aria-labelledby="contact-title">
-        <div class="contact-copy">
+      <section class="contact-section" id="kontakt" aria-labelledby="contact-title" data-section>
+        <div class="contact-copy reveal">
           <p class="eyebrow">Kontakt</p>
-          <h2 id="contact-title">Direkt anfragen</h2>
-          <p>
-            Sie planen ein Projekt oder brauchen kurzfristig Unterstützung? Kontaktieren Sie JR Gartengestaltung direkt
-            per Telefon oder E-Mail.
-          </p>
+          <h2 id="contact-title">Lassen Sie uns über Ihr Projekt sprechen.</h2>
+          <p>Eine kurze Beschreibung genügt. Wir klären gemeinsam, wie es weitergeht.</p>
         </div>
-
-        <div class="contact-box">
-          <div class="contact-line">
-            <span>Adresse</span>
-            <strong>Den langen Gärten 9, 66564 Ottweiler</strong>
-          </div>
-          <div class="contact-line">
-            <span>Mobil</span>
-            <strong>0162 / 92 92 182</strong>
-          </div>
-          <div class="contact-line">
-            <span>E-Mail</span>
-            <strong>JR-Gartengestaltung@web.de</strong>
-          </div>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="tel:+491629292182">Telefon-App öffnen</a>
-            <a class="btn btn-secondary" href="mailto:JR-Gartengestaltung@web.de?subject=Anfrage%20JR%20Gartengestaltung">
-              Mail-App öffnen
-            </a>
-          </div>
+        <div class="contact-box reveal">
+          <a class="contact-line" href="tel:+491629292182"><span>Mobil</span><strong>0162 / 92 92 182</strong></a>
+          <a class="contact-line" href="mailto:JR-Gartengestaltung@web.de"><span>E-Mail</span><strong>JR-Gartengestaltung@web.de</strong></a>
+          <div class="contact-line"><span>Adresse</span><strong>Den langen Gärten 9, 66564 Ottweiler</strong></div>
         </div>
-      </section>
-
-      <section class="legal-strip" id="impressum" aria-label="Rechtliches">
-        <article>
-          <h2>Impressum</h2>
-          <p>Platzhalter für das Impressum. Inhalte werden später ergänzt.</p>
-        </article>
-        <article id="datenschutz">
-          <h2>Datenschutzerklärung</h2>
-          <p>Platzhalter für die Datenschutzerklärung. Inhalte werden später ergänzt.</p>
-        </article>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>JR Gartengestaltung und Rundum-Service</p>
-      <div>
-        <a href="#impressum">Impressum</a>
-        <a href="#datenschutz">Datenschutz</a>
-      </div>
+      <a class="footer-brand" href="#start">JR Gartengestaltung</a>
+      <p>Garten- und Rundum-Service aus Ottweiler.</p>
+      <nav aria-label="Rechtliche Navigation">
+        <a href="galerie.html">Galerie</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
     </footer>
+
+    <nav class="mobile-actions" aria-label="Schnellkontakt">
+      <a href="tel:+491629292182">Anrufen</a>
+      <a href="mailto:JR-Gartengestaltung@web.de">E-Mail</a>
+    </nav>
   </body>
 </html>
