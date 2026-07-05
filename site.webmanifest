@@ -1,0 +1,16 @@
+{
+  "name": "JR Gartengestaltung",
+  "short_name": "JR Garten",
+  "description": "Garten- und Rundum-Service aus Ottweiler.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#070a08",
+  "theme_color": "#070a08",
+  "icons": [
+    {
+      "src": "assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

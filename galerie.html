@@ -3,18 +3,32 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Fotos und Videos von Projekten der JR Gartengestaltung in Ottweiler." />
+    <meta
+      name="description"
+      content="Projektgalerie der JR Gartengestaltung in Ottweiler mit Fotos von Gartenwegen, Erdarbeiten, Pflasterflächen, Schotterbeeten und Außenanlagen."
+    />
+    <meta name="robots" content="index,follow" />
     <meta name="theme-color" content="#070a08" />
-    <title>Galerie | JR Gartengestaltung</title>
-    <link rel="icon" type="image/png" href="assets/images/jr-logo-icon.png" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Projektgalerie | JR Gartengestaltung" />
+    <meta property="og:description" content="Echte Projektfotos aus Gartenbau, Erdarbeiten und Außenanlagen." />
+    <meta property="og:image" content="assets/images/og-jr-gartengestaltung.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Galerie | Projektfotos von JR Gartengestaltung</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <script src="assets/js/main.js" defer></script>
   </head>
   <body data-page="galerie">
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <div class="scroll-progress" aria-hidden="true"><span data-scroll-progress></span></div>
+
     <header class="site-header" data-header>
       <a class="brand" href="index.html" aria-label="JR Gartengestaltung Startseite">
-        <span class="brand-mark"><img src="assets/images/jr-logo-icon.png" alt="" /></span>
+        <span class="brand-mark"><img src="assets/images/jr-logo-icon.png" alt="" width="48" height="48" /></span>
         <span class="brand-text"><strong>JR Gartengestaltung</strong><span>Rundum-Service</span></span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" data-nav-toggle>
@@ -28,64 +42,153 @@
       </nav>
     </header>
 
-    <main>
-      <section class="subpage-hero">
+    <main id="main">
+      <section class="subpage-hero gallery-hero" aria-labelledby="gallery-title">
         <div class="reveal">
-          <p class="eyebrow">Fotos & Videos</p>
-          <h1>Projektgalerie</h1>
-          <p>Einblicke in Gartenbau, Pflege, Erdarbeiten und weitere Arbeiten rund um Haus und Grundstück.</p>
+          <p class="eyebrow">Projektfotos</p>
+          <h1 id="gallery-title">Galerie</h1>
+          <p>
+            Ausgewählte Arbeiten aus Gartenbau, Erdarbeiten, Pflasterflächen, Schotteranlagen und Pflege. Tippen oder
+            klicken öffnet die größere Ansicht.
+          </p>
         </div>
       </section>
 
       <section class="media-section" aria-labelledby="media-title">
-        <h2 id="media-title" class="visually-hidden">Medienübersicht</h2>
-        <div class="media-tabs" role="tablist" aria-label="Medien filtern">
-          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-filter="all">Alle</button>
-          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="foto">Fotos</button>
-          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="video">Videos</button>
+        <div class="media-heading reveal">
+          <div>
+            <p class="eyebrow">Aus der Praxis</p>
+            <h2 id="media-title">23 Einblicke in echte Projekte.</h2>
+          </div>
+          <p>Die Bilder sind komprimiert, werden erst bei Bedarf geladen und bleiben später einfach erweiterbar.</p>
         </div>
 
-        <div class="media-grid">
-          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-garten.svg">
-            <img src="assets/images/gallery-garten.svg" alt="Platzhalter für ein Gartenbau-Projekt" />
-            <figcaption><span>Foto</span><strong>Gartenbau</strong></figcaption>
-          </figure>
-          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-pflege.svg">
-            <img src="assets/images/gallery-pflege.svg" alt="Platzhalter für ein Pflegeprojekt" />
-            <figcaption><span>Foto</span><strong>Gartenpflege</strong></figcaption>
-          </figure>
-          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-erdarbeiten.svg">
-            <img src="assets/images/gallery-erdarbeiten.svg" alt="Platzhalter für ein Erdarbeiten-Projekt" />
-            <figcaption><span>Foto</span><strong>Erdarbeiten</strong></figcaption>
-          </figure>
-          <figure class="media-item reveal" role="button" tabindex="0" data-media="foto" data-lightbox-src="assets/images/gallery-baum.svg">
-            <img src="assets/images/gallery-baum.svg" alt="Platzhalter für eine Baumfällung" />
-            <figcaption><span>Foto</span><strong>Baumarbeiten</strong></figcaption>
-          </figure>
-          <figure class="media-item reveal" data-media="video">
-            <div class="media-placeholder" aria-label="Platzhalter für ein Projektvideo">
-              <span class="play-symbol" aria-hidden="true">▶</span>
-            </div>
-            <figcaption><span>Video</span><strong>Projektvideo folgt</strong></figcaption>
-          </figure>
-          <figure class="media-item reveal" data-media="video">
-            <div class="media-placeholder" aria-label="Platzhalter für ein weiteres Projektvideo">
-              <span class="play-symbol" aria-hidden="true">▶</span>
-            </div>
-            <figcaption><span>Video</span><strong>Projektvideo folgt</strong></figcaption>
-          </figure>
+        <div class="media-tabs" role="tablist" aria-label="Galerie filtern">
+          <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-filter="all">Alle</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="garten">Gartenbau</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="erdarbeiten">Erdarbeiten</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="pflaster">Pflaster</button>
+          <button class="tab-button" type="button" role="tab" aria-selected="false" data-filter="anlagen">Außenanlagen</button>
+        </div>
+
+        <div class="media-grid premium-gallery">
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-01-mini-bagger-wiese.webp" data-lightbox-title="Mini-Bagger im Wiesengrundstück">
+            <img src="assets/images/gallery/project-01-mini-bagger-wiese-thumb.webp" alt="Mini-Bagger auf einer Wiese für Grundstücksarbeiten" loading="eager" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Mini-Bagger im Wiesengrundstück</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-02-bagger-transport.webp" data-lightbox-title="Maschinentransport vor Ort">
+            <img src="assets/images/gallery/project-02-bagger-transport-thumb.webp" alt="Bagger vor Anhänger und Fahrzeug am Einsatzort" loading="lazy" decoding="async" width="655" height="900" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Maschinentransport vor Ort</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-03-holzzaun-sichtschutz.webp" data-lightbox-title="Holz-Sichtschutz am Grundstück">
+            <img src="assets/images/gallery/project-03-holzzaun-sichtschutz-thumb.webp" alt="Neu montierter Holz-Sichtschutz entlang einer Grundstücksgrenze" loading="lazy" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Holz-Sichtschutz am Grundstück</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-04-holzzaun-ecke.webp" data-lightbox-title="Sichtschutz mit sauberer Ecke">
+            <img src="assets/images/gallery/project-04-holzzaun-ecke-thumb.webp" alt="Holzzaun mit schwarzer Unterkonstruktion an einer Grundstücksecke" loading="lazy" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Sichtschutz mit sauberer Ecke</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-05-hang-erdarbeiten.webp" data-lightbox-title="Erdarbeiten im Hangbereich">
+            <img src="assets/images/gallery/project-05-hang-erdarbeiten-thumb.webp" alt="Bagger arbeitet in einem steilen Hangbereich neben einem Garten" loading="lazy" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Erdarbeiten im Hangbereich</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-06-strassenrand-bagger.webp" data-lightbox-title="Baggerarbeiten am Straßenrand">
+            <img src="assets/images/gallery/project-06-strassenrand-bagger-thumb.webp" alt="Bagger und Verdichter bei Arbeiten am Straßenrand" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Baggerarbeiten am Straßenrand</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-07-verkehrssicherung.webp" data-lightbox-title="Abgesicherter Arbeitsbereich">
+            <img src="assets/images/gallery/project-07-verkehrssicherung-thumb.webp" alt="Kleiner Bagger neben gesichertem Arbeitsbereich an einer Straße" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Verkehrssicherung</small><strong>Abgesicherter Arbeitsbereich</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-08-schotterbeet-gewerbe.webp" data-lightbox-title="Schotterbeet auf Gewerbefläche">
+            <img src="assets/images/gallery/project-08-schotterbeet-gewerbe-thumb.webp" alt="Schotterbeet mit jungen Pflanzen vor einem Zaun auf Gewerbefläche" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Schotterbeet auf Gewerbefläche</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-09-schotterflaeche-haus.webp" data-lightbox-title="Schotterfläche am Hauseingang">
+            <img src="assets/images/gallery/project-09-schotterflaeche-haus-thumb.webp" alt="Fertige Schotterfläche entlang einer Hauswand" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Schotterfläche am Hauseingang</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-10-eingang-schotter.webp" data-lightbox-title="Eingangsbereich mit Schotter und Mauer">
+            <img src="assets/images/gallery/project-10-eingang-schotter-thumb.webp" alt="Hauseingang mit Schotterfläche, Mauer und Pflasterweg" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Eingangsbereich mit Schotter</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="pflaster" data-lightbox-src="assets/images/gallery/project-11-weg-und-mauer.webp" data-lightbox-title="Wegführung mit Stützmauer">
+            <img src="assets/images/gallery/project-11-weg-und-mauer-thumb.webp" alt="Pflasterweg am Haus mit kleiner Stützmauer und Schotterfläche" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Pflaster</small><strong>Wegführung mit Stützmauer</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-12-schotteranlage-front.webp" data-lightbox-title="Schotteranlage an der Hausfront">
+            <img src="assets/images/gallery/project-12-schotteranlage-front-thumb.webp" alt="Großzügige Schotteranlage vor einem Wohnhaus" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Schotteranlage an der Hausfront</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="garten" data-lightbox-src="assets/images/gallery/project-13-hochbeet-teich.webp" data-lightbox-title="Hochbeet und Gartenweg am Teich">
+            <img src="assets/images/gallery/project-13-hochbeet-teich-thumb.webp" alt="Gartenweg zwischen Hochbeet und Teichterrasse" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Gartenbau</small><strong>Hochbeet und Gartenweg am Teich</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-14-schotterkante.webp" data-lightbox-title="Saubere Kanten an Schotterfläche">
+            <img src="assets/images/gallery/project-14-schotterkante-thumb.webp" alt="Schotterfläche mit sauberer Kante und Pflasterabschluss" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Saubere Kanten an Schotterfläche</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="pflaster" data-lightbox-src="assets/images/gallery/project-15-pflasterflaeche-eingang.webp" data-lightbox-title="Gepflasterte Fläche am Hauseingang">
+            <img src="assets/images/gallery/project-15-pflasterflaeche-eingang-thumb.webp" alt="Große gepflasterte Fläche vor einem Hauseingang" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Pflaster</small><strong>Gepflasterte Fläche am Hauseingang</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="anlagen" data-lightbox-src="assets/images/gallery/project-16-schotterbeet-toranlage.webp" data-lightbox-title="Schotterbeet an Toranlage">
+            <img src="assets/images/gallery/project-16-schotterbeet-toranlage-thumb.webp" alt="Schotterbeet mit Gräsern und Stauden neben einer Toranlage" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Außenanlage</small><strong>Schotterbeet an Toranlage</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="garten" data-lightbox-src="assets/images/gallery/project-17-gartenweg-schatten.webp" data-lightbox-title="Gartenweg unter Baumschatten">
+            <img src="assets/images/gallery/project-17-gartenweg-schatten-thumb.webp" alt="Neu angelegter Gartenweg unter einem Baum mit Schattenwurf" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Gartenbau</small><strong>Gartenweg unter Baumschatten</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="garten" data-lightbox-src="assets/images/gallery/project-18-gartenweg-bepflanzung.webp" data-lightbox-title="Gartenweg mit Bepflanzung">
+            <img src="assets/images/gallery/project-18-gartenweg-bepflanzung-thumb.webp" alt="Gartenweg zwischen Mulchflächen und frischer Bepflanzung" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Gartenbau</small><strong>Gartenweg mit Bepflanzung</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="garten" data-lightbox-src="assets/images/gallery/project-19-mulchweg-mauer.webp" data-lightbox-title="Mulchfläche entlang einer Mauer">
+            <img src="assets/images/gallery/project-19-mulchweg-mauer-thumb.webp" alt="Mulchfläche und Gartenweg entlang einer Gartenmauer" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Gartenbau</small><strong>Mulchfläche entlang einer Mauer</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-20-zufahrt-vorbereitung.webp" data-lightbox-title="Zufahrt in Vorbereitung">
+            <img src="assets/images/gallery/project-20-zufahrt-vorbereitung-thumb.webp" alt="Bagger bereitet eine Zufahrt auf einem ländlichen Grundstück vor" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Zufahrt in Vorbereitung</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="garten" data-lightbox-src="assets/images/gallery/project-21-gartenweg-hochbeet.webp" data-lightbox-title="Gartenweg und Hochbeet nach Fertigstellung">
+            <img src="assets/images/gallery/project-21-gartenweg-hochbeet-thumb.webp" alt="Fertiger Gartenweg mit Hochbeet, Mulch und Bepflanzung" loading="lazy" decoding="async" width="900" height="675" />
+            <span class="media-caption"><small>Gartenbau</small><strong>Gartenweg und Hochbeet</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="pflaster" data-lightbox-src="assets/images/gallery/project-22-treppe-hang.webp" data-lightbox-title="Treppe im Hang mit Natursteinen">
+            <img src="assets/images/gallery/project-22-treppe-hang-thumb.webp" alt="Treppe im Hangbereich mit Natursteinen und Mulch" loading="lazy" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Pflaster</small><strong>Treppe im Hang mit Natursteinen</strong></span>
+          </button>
+          <button class="media-item reveal" type="button" data-media="erdarbeiten" data-lightbox-src="assets/images/gallery/project-23-bagger-wiese.webp" data-lightbox-title="Baggerarbeiten in hoher Wiese">
+            <img src="assets/images/gallery/project-23-bagger-wiese-thumb.webp" alt="Bagger in hoher Wiese am Rand eines Grundstücks" loading="lazy" decoding="async" width="675" height="900" />
+            <span class="media-caption"><small>Erdarbeiten</small><strong>Baggerarbeiten in hoher Wiese</strong></span>
+          </button>
         </div>
       </section>
     </main>
 
     <dialog class="lightbox" data-lightbox aria-label="Große Bildansicht">
-      <button type="button" aria-label="Bildansicht schließen">✕</button>
-      <img src="" alt="" />
+      <button class="lightbox-close" type="button" aria-label="Bildansicht schließen">×</button>
+      <button class="lightbox-nav lightbox-prev" type="button" aria-label="Vorheriges Bild" data-lightbox-prev>‹</button>
+      <figure>
+        <img src="" alt="" />
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-next" type="button" aria-label="Nächstes Bild" data-lightbox-next>›</button>
     </dialog>
 
     <footer class="site-footer">
-      <a class="footer-brand" href="index.html">JR Gartengestaltung</a>
-      <p>Garten- und Rundum-Service aus Ottweiler.</p>
+      <div>
+        <a class="footer-brand" href="index.html">JR Gartengestaltung</a>
+        <p>Garten- und Rundum-Service aus Ottweiler.</p>
+      </div>
+      <address>
+        Den langen Gärten 9, 66564 Ottweiler<br />
+        <a href="tel:+491629292182">0162 / 92 92 182</a> ·
+        <a href="mailto:JR-Gartengestaltung@web.de">JR-Gartengestaltung@web.de</a><br />
+        Steuernummer: 030/260/07312 · USt-IdNr.: DE339777837
+      </address>
       <nav aria-label="Rechtliche Navigation">
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html">Datenschutz</a>
