@@ -841,32 +841,6 @@ a.contact-line:hover {
   color: var(--muted);
 }
 
-.media-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 28px;
-}
-
-.tab-button {
-  min-height: 42px;
-  padding: 9px 15px;
-  color: var(--muted);
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  cursor: pointer;
-  font-weight: 800;
-}
-
-.tab-button:hover,
-.tab-button:focus-visible,
-.tab-button.is-active {
-  color: var(--black);
-  background: var(--green);
-  border-color: var(--green);
-}
-
 .media-grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -955,6 +929,139 @@ a.contact-line:hover {
 
 .media-caption strong {
   line-height: 1.22;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Galerie Accordion                                                  */
+/* ------------------------------------------------------------------ */
+
+.gallery-accordion {
+  display: grid;
+  gap: 14px;
+}
+
+.gallery-panel {
+  overflow: hidden;
+  background: rgba(17, 23, 19, 0.72);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: border-color 220ms ease, background 220ms ease, transform 220ms ease;
+}
+
+.gallery-panel:hover {
+  border-color: rgba(119, 226, 53, 0.55);
+  background: rgba(17, 23, 19, 0.92);
+}
+
+.gallery-panel.is-open {
+  border-color: rgba(119, 226, 53, 0.55);
+  background: rgba(17, 23, 19, 0.92);
+}
+
+.gallery-panel__header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 20px 22px;
+  color: var(--text);
+  background: transparent;
+  border: 0;
+  border-radius: var(--radius);
+  cursor: pointer;
+  text-align: left;
+}
+
+.gallery-panel__header:focus-visible {
+  outline-offset: -2px;
+}
+
+.gallery-panel__icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  font-size: 1.35rem;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.gallery-panel__title {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+  flex: 1;
+}
+
+.gallery-panel__title strong {
+  font-size: 1.02rem;
+  letter-spacing: 0.01em;
+}
+
+.gallery-panel__title small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.gallery-panel__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.gallery-panel__count {
+  padding: 4px 10px;
+  color: var(--green-soft);
+  background: rgba(119, 226, 53, 0.1);
+  border: 1px solid rgba(119, 226, 53, 0.35);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.gallery-panel__arrow {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--muted);
+  font-size: 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  transition: transform 260ms ease, color 220ms ease, border-color 220ms ease;
+}
+
+.gallery-panel.is-open .gallery-panel__arrow {
+  color: var(--green);
+  border-color: rgba(119, 226, 53, 0.55);
+  transform: rotate(180deg);
+}
+
+.gallery-panel__content {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: max-height 300ms ease, opacity 300ms ease, transform 300ms ease;
+}
+
+.gallery-panel.is-open .gallery-panel__content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.gallery-panel__content.is-closing {
+  opacity: 0 !important;
+  transform: translateY(14px) !important;
+}
+
+.gallery-panel__content .media-grid {
+  padding: 0 22px 22px;
 }
 
 .lightbox {
@@ -1331,6 +1438,43 @@ a.contact-line:hover {
     padding: 48px 14px 14px;
   }
 
+  .gallery-accordion {
+    gap: 10px;
+  }
+
+  .gallery-panel__header {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .gallery-panel__icon {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+    font-size: 1.15rem;
+  }
+
+  .gallery-panel__title strong {
+    font-size: 0.95rem;
+  }
+
+  .gallery-panel__title small {
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+
+  .gallery-panel__meta {
+    gap: 8px;
+  }
+
+  .gallery-panel__count {
+    display: none;
+  }
+
+  .gallery-panel__content .media-grid {
+    padding: 0 16px 16px;
+  }
+
   .site-footer {
     gap: 12px;
     padding: 28px 18px;
@@ -1379,15 +1523,6 @@ a.contact-line:hover {
 
   .media-section {
     padding: 34px 18px 74px;
-  }
-
-  .media-tabs {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .tab-button:first-child {
-    grid-column: 1 / -1;
   }
 
   .lightbox {
